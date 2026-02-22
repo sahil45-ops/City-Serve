@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+
+    <!-- Tabs -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:backgroundTint="#FF5252"
+            android:text="Logout"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="96dp"
+            android:text="Admin"
+            android:textColor="#141313"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/adminDashboardButton"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="16dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/admin_dashboard_desc"
+            android:src="@android:drawable/ic_menu_manage"
+            app:tint="#000000" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/tabs"
+        android:layout_below="@id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#181F2A"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp">
+        <TextView
+            android:id="@+id/tabOpen"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Open"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@drawable/tab_selected_bg" />
+        <TextView
+            android:id="@+id/tabOnHold"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="On hold"
+            android:textColor="#9CA3AF"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@android:color/transparent" />
+        <TextView
+            android:id="@+id/tabClosed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Closed"
+            android:textColor="#9CA3AF"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@android:color/transparent" />
+        <TextView
+            android:id="@+id/tabAll"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="All"
+            android:textColor="#9CA3AF"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@android:color/transparent" />
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_below="@id/tabs"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="#2C3440" />
+
+    <!-- Complaints List -->
+    <LinearLayout
+        android:id="@+id/complaintsList"
+        android:layout_below="@id/tabs"
+        android:layout_above="@+id/btnAddComplaint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+        <!-- Complaint Item 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#004D9A"
+            android:padding="16dp"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="189dp"
+                android:layout_height="40dp"
+                android:text="Pothole Complaint"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:text="Complaint #12345 · 3 days ago"
+                android:textColor="#9CA3AF"
+                android:textSize="13sp"
+                android:layout_height="20dp"
+                android:layout_width="350dp"
+                android:layout_marginTop="2dp"/>
+
+            <Button
+                android:id="@+id/btnViewComplaint1"
+                android:layout_width="80dp"
+                android:layout_height="36dp"
+                android:text="View"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#3B82F6"
+                android:layout_gravity="end"
+                android:layout_marginTop="8dp"
+                android:elevation="2dp"/>
+
+        </LinearLayout>
+        <!-- Complaint Item 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#004D9A"
+            android:padding="16dp"
+            android:layout_marginBottom="8dp">
+            <TextView
+                android:text="Garbage not collected at 5678 Market St."
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:layout_height="40dp"
+                android:layout_width="350dp"
+                android:textStyle="bold"/>
+            <TextView
+                android:text="Complaint #12346 · 2 days ago"
+                android:textColor="#9CA3AF"
+                android:textSize="13sp"
+                android:layout_height="20dp"
+                android:layout_width="350dp"
+                android:layout_marginTop="2dp" />
+
+            <Button
+                android:id="@+id/btnViewComplaint2"
+                android:layout_width="80dp"
+                android:layout_height="36dp"
+                android:text="View"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#3B82F6"
+                android:layout_gravity="end"
+                android:layout_marginTop="8dp"
+                android:elevation="2dp"/>
+
+        </LinearLayout>
+        <!-- Complaint Item 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#004D9A"
+            android:padding="16dp">
+            <TextView
+                android:text="Street light broken at 9101 Market St."
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:layout_height="40dp"
+                android:layout_width="350dp"
+                android:textStyle="bold" />
+            <TextView
+                android:text="Complaint #12347 · 1 day ago"
+                android:textColor="#9CA3AF"
+                android:textSize="13sp"
+                android:layout_height="20dp"
+                android:layout_width="350dp"
+                android:layout_marginTop="2dp" />
+
+            <Button
+                android:id="@+id/btnViewComplaint3"
+                android:layout_width="80dp"
+                android:layout_height="36dp"
+                android:text="View"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#3B82F6"
+                android:layout_gravity="end"
+                android:layout_marginTop="8dp"
+                android:elevation="2dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Add Complaint Button -->
+    <Button
+        android:id="@+id/btnAddComplaint"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_margin="16dp"
+        android:backgroundTint="#3B82F6"
+        android:text="Add complaint"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+</RelativeLayout> 

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CityServe"
+        tools:targetApi="31">
+        <activity
+            android:name=".exx"
+            android:exported="false" />
+        <activity
+            android:name=".Complaint12345"
+            android:exported="false"
+            android:theme="@style/Theme.CityServe" />
+        <activity
+            android:name=".Complaint1234"
+            android:exported="false"
+            android:theme="@style/Theme.CityServe" />
+        <activity
+            android:name=".Complaint123"
+            android:exported="false"
+            android:theme="@style/Theme.CityServe" />
+        <activity
+            android:name=".Complaint12"
+            android:exported="false"
+            android:theme="@style/Theme.CityServe" />
+        <activity
+            android:name=".ImportantLinksActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Statistic"
+            android:exported="false" />
+        <activity
+            android:name=".Complaints"
+            android:exported="false" />
+        <activity
+            android:name=".profile"
+            android:exported="false" />
+        <activity
+            android:name=".PreviousComplaints"
+            android:exported="false" />
+        <activity
+            android:name=".home"
+            android:exported="false" />
+        <activity
+            android:name=".TrackComplaints"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Onboarding3Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Onboarding2Activity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:exported="false"
+            android:label="@string/title_activity_onboarding2"
+            android:theme="@style/Theme.CityServe.Fullscreen" />
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".AuthorityLogin"
+            android:exported="false" />
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ComplaintDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NewComplaintActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
