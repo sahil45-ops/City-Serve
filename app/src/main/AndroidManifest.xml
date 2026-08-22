@@ -12,25 +12,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.CityServe"
         tools:targetApi="31">
+
         <activity
             android:name=".exx"
             android:exported="false" />
-        <activity
-            android:name=".Complaint12345"
-            android:exported="false"
-            android:theme="@style/Theme.CityServe" />
-        <activity
-            android:name=".Complaint1234"
-            android:exported="false"
-            android:theme="@style/Theme.CityServe" />
-        <activity
-            android:name=".Complaint123"
-            android:exported="false"
-            android:theme="@style/Theme.CityServe" />
-        <activity
-            android:name=".Complaint12"
-            android:exported="false"
-            android:theme="@style/Theme.CityServe" />
         <activity
             android:name=".ImportantLinksActivity"
             android:exported="false" />
@@ -75,7 +60,6 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
